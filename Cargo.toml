@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "miru-core",
+    "miru-app",
+]
+
+[workspace.package]
+version = "1.2.0"
+edition = "2021"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

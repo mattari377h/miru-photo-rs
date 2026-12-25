@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Miru Photo Editor
+Comment=Fast, local-first, AI-native photo editor written in Rust
+Exec=miru-photo-rs %F
+Terminal=false
+Categories=Graphics;Photography;RasterGraphics;
+MimeType=image/jpeg;image/png;image/tiff;image/webp;image/x-nikon-nef;image/x-canon-cr2;image/x-sony-arw;image/x-adobe-dng;

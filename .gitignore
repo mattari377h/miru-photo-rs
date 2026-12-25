@@ -1,0 +1,13 @@
+/target/
+*.log
+*.tmp
+screenshot_*.png
+*.jpg
+*.jpeg
+*.NEF
+*.nef
+*.JPG
+*.JPEG
+test_samples/real_product/
+test_samples/real_landscape/
+test_samples/cc0_raw/
